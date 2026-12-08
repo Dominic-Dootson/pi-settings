@@ -1,0 +1,10 @@
+{
+  "lastChangelogVersion": "1.8.0",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-subagents@0.90.0\",\"scope\":\"project\"}": "0.90.0"
+  },
+  "packages": [
+    "npm:@earendil-works/pi-radius",
+    "npm:pi-rex-adapter"
+  ]
+}
