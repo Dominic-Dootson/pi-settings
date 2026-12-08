@@ -9,6 +9,9 @@
     "alphaxiv": {
       "url": "https://api.alphaxiv.org/mcp/v1",
       "exposure": "hidden"
+    },
+    "notion": {
+      "url": "https://mcp.notion.com/mcp"
     }
   }
 }
