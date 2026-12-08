@@ -1,0 +1,8 @@
+{
+  "name": "pi-extensions",
+  "private": true,
+  "dependencies": {
+    "@earendil-works/pi-radius": "^0.1.19",
+    "pi-rex-adapter": "^0.1.14"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "radius": {
+      "url": "https://radius.pi.dev/mcp",
+      "auth": {
+        "provider": "radius"
+      }
+    },
+    "alphaxiv": {
+      "url": "https://api.alphaxiv.org/mcp/v1",
+      "exposure": "hidden"
+    }
+  }
+}
