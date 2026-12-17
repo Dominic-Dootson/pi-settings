@@ -1,10 +1,20 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents@0.90.0\",\"scope\":\"project\"}": "0.90.0"
+    "{\"source\":\"npm:pi-subagents@0.90.0\",\"scope\":\"project\"}": "0.90.0",
+    "{\"source\":\"npm:pi-subagents@^0.90.0\",\"scope\":\"project\"}": "0.90.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.10.0"
   },
   "packages": [
     "npm:@earendil-works/pi-radius",
-    "npm:pi-rex-adapter"
-  ]
+    "npm:pi-rex-adapter",
+    "npm:pi-web-access",
+    "npm:@ff-labs/pi-fff",
+    "npm:pi-context-view",
+    "../../tarn"
+  ],
+  "defaultProvider": "radius",
+  "defaultModel": "gemini-4-neon",
+  "radiusIntroShown": true
 }
